@@ -1,0 +1,651 @@
+{
+ "items": [
+  {
+   "id": "gates-gate1",
+   "title": "Laser-cut stainless steel & wood-finish gate",
+   "category": "gates",
+   "kind": "project",
+   "image": "/images/gates/gate1.webp",
+   "order": 0
+  },
+  {
+   "id": "gates-gate2",
+   "title": "Wood-finish sliding gate with laser-cut panel",
+   "category": "gates",
+   "kind": "project",
+   "image": "/images/gates/gate2.webp",
+   "order": 1
+  },
+  {
+   "id": "gates-gate3",
+   "title": "Wood-finish compound gate with glass balcony",
+   "category": "gates",
+   "kind": "project",
+   "image": "/images/gates/gate3.webp",
+   "order": 2
+  },
+  {
+   "id": "gates-gate4",
+   "title": "Wood-finish panel gate & classic ornamental gate",
+   "category": "gates",
+   "kind": "project",
+   "image": "/images/gates/gate4.webp",
+   "order": 3
+  },
+  {
+   "id": "gates-gate5",
+   "title": "Stainless steel & wood-finish sliding gate",
+   "category": "gates",
+   "kind": "project",
+   "image": "/images/gates/gate5.webp",
+   "order": 4
+  },
+  {
+   "id": "gates-gate6",
+   "title": "Wood-finish gate with steel inlays",
+   "category": "gates",
+   "kind": "project",
+   "image": "/images/gates/gate6.webp",
+   "order": 5
+  },
+  {
+   "id": "gates-gate7",
+   "title": "Illuminated designer main gate",
+   "category": "gates",
+   "kind": "project",
+   "image": "/images/gates/gate7.webp",
+   "order": 6
+  },
+  {
+   "id": "gates-gate-9",
+   "title": "Laser-cut floral pattern gate",
+   "category": "gates",
+   "kind": "project",
+   "image": "/images/gates/gate-9.webp",
+   "order": 7
+  },
+  {
+   "id": "gates-gate",
+   "title": "Wood-finish steel gate",
+   "category": "gates",
+   "kind": "project",
+   "image": "/images/gates/gate.webp",
+   "order": 8
+  },
+  {
+   "id": "gates-c-gate",
+   "title": "Stainless steel collapsible gate",
+   "category": "gates",
+   "kind": "project",
+   "image": "/images/gates/c-gate.webp",
+   "order": 9
+  },
+  {
+   "id": "gates-gate-8",
+   "title": "Stainless steel safety gates",
+   "category": "gates",
+   "kind": "project",
+   "image": "/images/gates/gate-8.webp",
+   "order": 10
+  },
+  {
+   "id": "ss-railings-bend-railing",
+   "title": "Curved staircase railing",
+   "category": "ss-railings",
+   "kind": "project",
+   "image": "/images/ss-railings/bend-railing.webp",
+   "order": 0
+  },
+  {
+   "id": "ss-railings-brass-railing",
+   "title": "Brass-finish staircase railing",
+   "category": "ss-railings",
+   "kind": "project",
+   "image": "/images/ss-railings/brass-railing.webp",
+   "order": 1
+  },
+  {
+   "id": "ss-railings-ms-railing-2",
+   "title": "Leaf-pattern decorative railing",
+   "category": "ss-railings",
+   "kind": "project",
+   "image": "/images/ss-railings/ms-railing-2.webp",
+   "order": 2
+  },
+  {
+   "id": "ss-railings-pipe-railing",
+   "title": "Stainless steel pipe railing",
+   "category": "ss-railings",
+   "kind": "project",
+   "image": "/images/ss-railings/pipe-railing.webp",
+   "order": 3
+  },
+  {
+   "id": "ss-railings-sc-4",
+   "title": "Stainless steel wire-rope walkway railing",
+   "category": "ss-railings",
+   "kind": "project",
+   "image": "/images/ss-railings/sc-4.webp",
+   "order": 4
+  },
+  {
+   "id": "glass-railings-glass-railing1",
+   "title": "Glass staircase railing",
+   "category": "glass-railings",
+   "kind": "project",
+   "image": "/images/glass-railings/glass-railing1.webp",
+   "order": 0
+  },
+  {
+   "id": "glass-railings-glass-railing2",
+   "title": "Frameless rooftop glass railing",
+   "category": "glass-railings",
+   "kind": "project",
+   "image": "/images/glass-railings/glass-railing2.webp",
+   "order": 1
+  },
+  {
+   "id": "glass-railings-glass-railing3",
+   "title": "Glass balcony & glass floor railing",
+   "category": "glass-railings",
+   "kind": "project",
+   "image": "/images/glass-railings/glass-railing3.webp",
+   "order": 2
+  },
+  {
+   "id": "glass-railings-glass-railing4",
+   "title": "Glass railing for floating staircase",
+   "category": "glass-railings",
+   "kind": "project",
+   "image": "/images/glass-railings/glass-railing4.webp",
+   "order": 3
+  },
+  {
+   "id": "glass-railings-c-1",
+   "title": "Glass balcony railing with etched panels",
+   "category": "glass-railings",
+   "kind": "project",
+   "image": "/images/glass-railings/c-1.webp",
+   "order": 4
+  },
+  {
+   "id": "glass-railings-c-2",
+   "title": "Curved glass canopy",
+   "category": "glass-railings",
+   "kind": "project",
+   "image": "/images/glass-railings/c-2.webp",
+   "order": 5
+  },
+  {
+   "id": "glass-railings-iv-4",
+   "title": "Glass staircase railing with designer posts",
+   "category": "glass-railings",
+   "kind": "project",
+   "image": "/images/glass-railings/iv-4.webp",
+   "order": 6
+  },
+  {
+   "id": "laser-cutting-laser-cutting-1",
+   "title": "Laser-cut decorative door panels",
+   "category": "laser-cutting",
+   "kind": "project",
+   "image": "/images/laser-cutting/laser-cutting-1.webp",
+   "order": 0
+  },
+  {
+   "id": "laser-cutting-laser-cutting-2",
+   "title": "Laser-cut floral gate & name plate",
+   "category": "laser-cutting",
+   "kind": "project",
+   "image": "/images/laser-cutting/laser-cutting-2.webp",
+   "order": 1
+  },
+  {
+   "id": "laser-cutting-rk-grill",
+   "title": "Laser-cut Radha Krishna art grill",
+   "category": "laser-cutting",
+   "kind": "project",
+   "image": "/images/laser-cutting/rk-grill.webp",
+   "order": 2
+  },
+  {
+   "id": "laser-cutting-post-box",
+   "title": "Laser-cut letter box",
+   "category": "laser-cutting",
+   "kind": "project",
+   "image": "/images/laser-cutting/post-box.webp",
+   "order": 3
+  },
+  {
+   "id": "corten-steel-corten-steel",
+   "title": "Corten steel facade cladding",
+   "category": "corten-steel",
+   "kind": "project",
+   "image": "/images/corten-steel/corten-steel.webp",
+   "order": 0
+  },
+  {
+   "id": "corten-steel-corten-steel2",
+   "title": "Corten steel perforated facade",
+   "category": "corten-steel",
+   "kind": "project",
+   "image": "/images/corten-steel/corten-steel2.webp",
+   "order": 1
+  },
+  {
+   "id": "metal-doors-door-1",
+   "title": "Wood-finish metal door with decorative inserts",
+   "category": "metal-doors",
+   "kind": "project",
+   "image": "/images/metal-doors/door-1.webp",
+   "order": 0
+  },
+  {
+   "id": "metal-doors-door-2",
+   "title": "Jali-pattern metal door frame",
+   "category": "metal-doors",
+   "kind": "project",
+   "image": "/images/metal-doors/door-2.webp",
+   "order": 1
+  },
+  {
+   "id": "metal-doors-jw-1",
+   "title": "Curved steel door frame",
+   "category": "metal-doors",
+   "kind": "project",
+   "image": "/images/metal-doors/jw-1.webp",
+   "order": 2
+  },
+  {
+   "id": "metal-doors-jw-2",
+   "title": "Stainless steel safety door",
+   "category": "metal-doors",
+   "kind": "project",
+   "image": "/images/metal-doors/jw-2.webp",
+   "order": 3
+  },
+  {
+   "id": "metal-doors-jw-3",
+   "title": "Stainless steel entrance gates",
+   "category": "metal-doors",
+   "kind": "project",
+   "image": "/images/metal-doors/jw-3.webp",
+   "order": 4
+  },
+  {
+   "id": "architectural-lift-1",
+   "title": "Glass lift enclosure",
+   "category": "architectural",
+   "kind": "project",
+   "image": "/images/architectural/lift-1.webp",
+   "order": 0
+  },
+  {
+   "id": "architectural-lift-2",
+   "title": "Steel & glass lift structure",
+   "category": "architectural",
+   "kind": "project",
+   "image": "/images/architectural/lift-2.webp",
+   "order": 1
+  },
+  {
+   "id": "architectural-pyramid",
+   "title": "Glass pyramid skylight",
+   "category": "architectural",
+   "kind": "project",
+   "image": "/images/architectural/pyramid.webp",
+   "order": 2
+  },
+  {
+   "id": "architectural-chamber",
+   "title": "Metal inspection chamber cover",
+   "category": "architectural",
+   "kind": "project",
+   "image": "/images/architectural/chamber.webp",
+   "order": 3
+  },
+  {
+   "id": "architectural-iv-1",
+   "title": "Metal lotus wall installation",
+   "category": "architectural",
+   "kind": "project",
+   "image": "/images/architectural/iv-1.webp",
+   "order": 4
+  },
+  {
+   "id": "interior-ms-railing",
+   "title": "Gold-finish decorative partitions",
+   "category": "interior",
+   "kind": "project",
+   "image": "/images/interior/ms-railing.webp",
+   "order": 0
+  },
+  {
+   "id": "interior-mirror-frame",
+   "title": "Designer mirror frame & partition",
+   "category": "interior",
+   "kind": "project",
+   "image": "/images/interior/mirror-frame.webp",
+   "order": 1
+  },
+  {
+   "id": "interior-mirror-frame1",
+   "title": "Gold-finish arch partitions",
+   "category": "interior",
+   "kind": "project",
+   "image": "/images/interior/mirror-frame1.webp",
+   "order": 2
+  },
+  {
+   "id": "interior-pooja-room",
+   "title": "Pooja room fabrication",
+   "category": "interior",
+   "kind": "project",
+   "image": "/images/interior/pooja-room.webp",
+   "order": 3
+  },
+  {
+   "id": "interior-metal-beeding",
+   "title": "Metal beading interior detailing",
+   "category": "interior",
+   "kind": "project",
+   "image": "/images/interior/metal-beeding.webp",
+   "order": 4
+  },
+  {
+   "id": "sculptures-sculpture1",
+   "title": "Outdoor stainless steel sculptures",
+   "category": "sculptures",
+   "kind": "project",
+   "image": "/images/sculptures/sculpture1.webp",
+   "order": 0
+  },
+  {
+   "id": "sculptures-sculpture2",
+   "title": "Geometric & sphere metal sculptures",
+   "category": "sculptures",
+   "kind": "project",
+   "image": "/images/sculptures/sculpture2.webp",
+   "order": 1
+  },
+  {
+   "id": "sculptures-iv-2",
+   "title": "Tree of life metal art",
+   "category": "sculptures",
+   "kind": "project",
+   "image": "/images/sculptures/iv-2.webp",
+   "order": 2
+  },
+  {
+   "id": "sculptures-iv-3",
+   "title": "Spiral helix installation",
+   "category": "sculptures",
+   "kind": "project",
+   "image": "/images/sculptures/iv-3.webp",
+   "order": 3
+  },
+  {
+   "id": "structures-sc-1",
+   "title": "Steel framework structure",
+   "category": "structures",
+   "kind": "project",
+   "image": "/images/structures/sc-1.webp",
+   "order": 0
+  },
+  {
+   "id": "structures-sc-2",
+   "title": "Steel storage platforms",
+   "category": "structures",
+   "kind": "project",
+   "image": "/images/structures/sc-2.webp",
+   "order": 1
+  },
+  {
+   "id": "structures-sc-3",
+   "title": "Stainless steel dining tables & benches",
+   "category": "structures",
+   "kind": "project",
+   "image": "/images/structures/sc-3.webp",
+   "order": 2
+  },
+  {
+   "id": "furniture-1",
+   "title": "Arc-base dining table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/1.webp",
+   "order": 0
+  },
+  {
+   "id": "furniture-2",
+   "title": "Ring-base glass table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/2.webp",
+   "order": 1
+  },
+  {
+   "id": "furniture-3",
+   "title": "Gold-finish dining table frame",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/3.webp",
+   "order": 2
+  },
+  {
+   "id": "furniture-4",
+   "title": "Angular-base dining table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/4.webp",
+   "order": 3
+  },
+  {
+   "id": "furniture-5",
+   "title": "Rose-gold dining table base",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/5.webp",
+   "order": 4
+  },
+  {
+   "id": "furniture-6",
+   "title": "Gold-finish table frame",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/6.webp",
+   "order": 5
+  },
+  {
+   "id": "furniture-7",
+   "title": "Dining table with steel base",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/7.webp",
+   "order": 6
+  },
+  {
+   "id": "furniture-8",
+   "title": "Curved-leg dining table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/8.webp",
+   "order": 7
+  },
+  {
+   "id": "furniture-9",
+   "title": "Round dining table base",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/9.webp",
+   "order": 8
+  },
+  {
+   "id": "furniture-10",
+   "title": "Gold-finish table frame",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/10.webp",
+   "order": 9
+  },
+  {
+   "id": "furniture-11",
+   "title": "V-base dining table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/11.webp",
+   "order": 10
+  },
+  {
+   "id": "furniture-12",
+   "title": "Sculpted coffee table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/12.webp",
+   "order": 11
+  },
+  {
+   "id": "furniture-13",
+   "title": "Linear-bar dining table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/13.webp",
+   "order": 12
+  },
+  {
+   "id": "furniture-14",
+   "title": "Interlaced gold dining table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/14.webp",
+   "order": 13
+  },
+  {
+   "id": "furniture-15",
+   "title": "Stainless steel table frame",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/15.webp",
+   "order": 14
+  },
+  {
+   "id": "furniture-16",
+   "title": "Ring-design console table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/16.webp",
+   "order": 15
+  },
+  {
+   "id": "furniture-17",
+   "title": "Layered gold coffee table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/17.webp",
+   "order": 16
+  },
+  {
+   "id": "furniture-18",
+   "title": "Nesting round side tables",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/18.webp",
+   "order": 17
+  },
+  {
+   "id": "furniture-19",
+   "title": "Gold-finish coffee table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/19.webp",
+   "order": 18
+  },
+  {
+   "id": "furniture-20",
+   "title": "Pedestal side table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/20.webp",
+   "order": 19
+  },
+  {
+   "id": "furniture-21",
+   "title": "Fluted gold side table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/21.webp",
+   "order": 20
+  },
+  {
+   "id": "furniture-22",
+   "title": "Gold-finish console table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/22.webp",
+   "order": 21
+  },
+  {
+   "id": "furniture-23",
+   "title": "Lounge chair frame",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/23.webp",
+   "order": 22
+  },
+  {
+   "id": "furniture-24",
+   "title": "Curved-base dining table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/24.webp",
+   "order": 23
+  },
+  {
+   "id": "furniture-sofa",
+   "title": "Hexagon-back dining chairs",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/sofa.webp",
+   "order": 24
+  },
+  {
+   "id": "furniture-sofa-1",
+   "title": "Gold-finish furniture legs & frames",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/sofa-1.webp",
+   "order": 25
+  },
+  {
+   "id": "furniture-sofa-2",
+   "title": "Gold-finish sofa & table frames",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/sofa-2.webp",
+   "order": 26
+  },
+  {
+   "id": "furniture-swing",
+   "title": "Geodesic swing chair",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/swing.webp",
+   "order": 27
+  },
+  {
+   "id": "furniture-centre-table",
+   "title": "Glass centre table",
+   "category": "furniture",
+   "kind": "product",
+   "image": "/images/furniture/centre-table.webp",
+   "order": 28
+  }
+ ],
+ "hero": [
+  "/images/hero/corten-steel2.webp",
+  "/images/hero/glass-railing2.webp",
+  "/images/hero/gate3.webp",
+  "/images/hero/iv-4.webp",
+  "/images/hero/gate7.webp"
+ ]
+}

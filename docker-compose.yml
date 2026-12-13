@@ -1,0 +1,20 @@
+# docker compose up -d --build   → website + API on http://localhost:5000
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes: [mongo-data:/data/db]
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on: [mongo]
+    ports: ["5000:5000"]
+    env_file: server/.env
+    environment:
+      MONGODB_URI: mongodb://mongo:27017/aps_fabrication
+      NODE_ENV: production
+      SERVE_CLIENT: "true"
+    volumes: [uploads:/app/uploads]
+volumes:
+  mongo-data:
+  uploads:
