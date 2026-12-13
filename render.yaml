@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: aps-fabrication
+    runtime: node
+    plan: free
+    buildCommand: >-
+      npm install --prefix client --include=dev &&
+      npm install --prefix server --include=dev &&
+      npm run build --prefix client &&
+      npm run build --prefix server
+    startCommand: npm start --prefix server
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 20.18.0
+      - key: NODE_ENV
+        value: production
+      - key: SERVE_CLIENT
+        value: "true"
+      - key: CLIENT_DIST
+        value: ../client/dist
+      - key: JWT_SECRET
+        generateValue: true
+      - key: MONGODB_URI
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
